@@ -187,3 +187,4 @@ obj
 
 # Claude
 .claude/*.local.json
+.gitnexus
